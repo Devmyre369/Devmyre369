@@ -1,179 +1,142 @@
-<div align="center">
+&#x20;\<div align="center">
 
 # Hey, I'm Dev 👋
 
-### B.Tech CSE Student • AI & Cybersecurity Builder • Open Source Learner
+### Computer Science Student | Software Engineer | AI & Security Builder
 
-<p>
-  <a href="https://github.com/Devmyre369">
-    <img src="https://img.shields.io/badge/GitHub-DevKumar57--67-181717?style=for-the-badge&logo=github" />
-  </a>
-  <img src="https://img.shields.io/badge/Focus-AI%20%7C%20Cybersecurity%20%7C%20Open%20Source-0A66C2?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Building-Real%20World%20Projects-2EA44F?style=for-the-badge" />
-</p>
+I build software, explore emerging technologies, and turn ideas into working systems.
 
-> **I learn by building, break things to understand them, and build again.**
+\
 
-</div>
+
+> **Learn by building. Understand by experimenting. Improve by creating.**
+
+\</div>
 
 ---
 
 ## 👨‍💻 About Me
 
-I'm a **Computer Science student** interested in building practical systems at the intersection of:
+I'm a Computer Science and Engineering student specializing in Artificial Intelligence and Machine Learning.
 
-- 🤖 Artificial Intelligence
-- 🛡️ Cybersecurity
-- 💻 Software Engineering
-- 🌐 Open Source
-- 🧠 Data Structures & Algorithms
-- 🚀 Startups & Developer Products
+My interests span:
 
-I enjoy taking an idea from **"What if...?" → prototype → working product**.
+- **Software Engineering** — building applications, APIs, and scalable systems.
+- **Artificial Intelligence** — machine learning, LLMs, and AI agents.
+- **Cybersecurity** — application security and securing AI-powered systems.
+- **Open Source** — learning through collaboration and contributing to projects.
+- **Computer Science** — algorithms, data structures, and systems thinking.
 
-Currently, I'm focused on becoming a stronger software engineer while exploring
-AI agents, cybersecurity, open-source development and systems thinking.
+I enjoy exploring problems, understanding how things work beneath the surface, and transforming ideas into practical projects.
 
----
+## 🚀 Featured Projects
 
-## 🚀 What I'm Building
+### 🌐 Beyond Your Bubble (BYB)
+
+An event-driven social discovery platform designed to help people experience and engage with events happening around them—even when they cannot attend in person.
+
+**Core areas:** Event discovery, communities, real-world experiences, and event-related media.
+
+`React` `TypeScript` `Django` `Django REST Framework` `PostgreSQL`
+
+[Explore repository](https://github.com/Devmyre369/BeyondyourBubble)
 
 ### 🛡️ AgentGuard
 
-A developer-focused cybersecurity platform designed around the security of
-AI agents and their interactions with:
+An experimental security platform exploring runtime protection for AI agents and their interactions with tools and external systems.
 
-- Tools
-- APIs
-- MCP servers
-- External systems
-- Sensitive developer data
+The project explores policy-based action control, risk evaluation, and human approval workflows.
 
-The goal is simple:
+`Python` `FastAPI` `Streamlit` `AI Security`
 
-> **AI agents are becoming more capable. Their security should evolve with them.**
-
-🔗 Explore the project on my GitHub repositories.
-
----
+[Explore repositories](https://github.com/Devmyre369?tab=repositories)
 
 ### 🔥 OpenForge
 
-An open-source learning platform designed to help developers:
+An open-source learning platform concept focused on connecting technical learning with practical development.
 
-- Learn technical skills
-- Track their progress
-- Identify skill gaps
-- Test their knowledge
-- Build alongside their learning journey
+The broader vision is to help developers learn, build, assess their skills, and identify areas for improvement.
 
-The idea is to combine **learning + building + feedback** in one ecosystem.
+[Explore repository](https://github.com/Devmyre369/openforge)
 
----
+### ⚛️ BoseQX
 
-### ⚛️ Quantum Mathematics Research
+An early-stage Python project exploring mathematical foundations and abstractions for quantum computing.
 
-Exploring the idea of a Python-based mathematics library focused on
-quantum computing concepts for:
+The focus is on making quantum mathematical concepts easier to represent and work with programmatically.
 
-- Students
-- Researchers
-- Developers
-- Quantum computing enthusiasts
+`Python` `NumPy` `Mathematics` `Quantum Computing`
 
-A long-term project exploring the intersection of **mathematics,
-programming and quantum computing**.
+[Explore repository](https://github.com/Devmyre369/BoseQX)
 
 ---
 
-## 🏆 Achievements
+## 🏆 Achievement
 
-🥇 **1st Place — GFG CatalystHack**
+🥇 **1st Place — GeeksforGeeks CatalystHack**
 
-Built **AgentGuard** with my team **Maverick Coders**.
-
-Our team finished **#1**, making us the only team from our college
-to finish in the top 3.
+Built AgentGuard as part of **Team Maverick Coders**.
 
 ---
 
-## 💻 Competitive Programming & Data Science
+## 💻 Competitive Programming & Problem Solving
 
-### Competitive Programming
+I regularly practice data structures, algorithms, and problem-solving across competitive programming platforms.
 
-<p>
-  <a href="https://www.codechef.com/users/devnet09">
-    <img src="https://skillicons.dev/icons?i=codechef" />
-  </a>
-  <a href="https://leetcode.com/u/Devmyre/">
-    <img src="https://skillicons.dev/icons?i=leetcode" />
-  </a>
-  <a href="https://www.geeksforgeeks.org/profile/devmyre">
-    <img src="https://skillicons.dev/icons?i=geeksforgeeks" />
-  </a>
-  <a href="https://www.hackerrank.com/profile/cheekydev">
-    <img src="https://skillicons.dev/icons?i=hackerrank" />
-  </a>
-</p>
-
-**CodeChef:** 1999 Rating  
-**Username:** [devnet09](https://www.codechef.com/users/devnet09)
-
-**LeetCode:** [Devmyre](https://leetcode.com/u/Devmyre/)
-
-**GeeksforGeeks:** [Devmyre](https://www.geeksforgeeks.org/profile/devmyre)
-
-**HackerRank:** [cheekydev](https://www.hackerrank.com/profile/cheekydev)
+\<p align="left">   \<a href="[https://www.codechef.com/users/devnet09](https://www.codechef.com/users/devnet09)">     \<img src="[https://img.shields.io/badge/CodeChef-devnet09-5B4638?style=for-the-badge&logo=codechef&logoColor=white](https://img.shields.io/badge/CodeChef-devnet09-5B4638?style=for-the-badge\&logo=codechef\&logoColor=white)" />   \</a>   \<a href="[https://leetcode.com/u/Devmyre/](https://leetcode.com/u/Devmyre/)">     \<img src="[https://img.shields.io/badge/LeetCode-Devmyre-FFA116?style=for-the-badge&logo=leetcode&logoColor=black](https://img.shields.io/badge/LeetCode-Devmyre-FFA116?style=for-the-badge\&logo=leetcode\&logoColor=black)" />   \</a>   \<a href="[https://www.geeksforgeeks.org/profile/devmyre](https://www.geeksforgeeks.org/profile/devmyre)">     \<img src="[https://img.shields.io/badge/GeeksforGeeks-Devmyre-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white](https://img.shields.io/badge/GeeksforGeeks-Devmyre-2F8D46?style=for-the-badge\&logo=geeksforgeeks\&logoColor=white)" />   \</a>   \<a href="[https://www.hackerrank.com/profile/cheekydev](https://www.hackerrank.com/profile/cheekydev)">     \<img src="[https://img.shields.io/badge/HackerRank-cheekydev-00EA64?style=for-the-badge&logo=hackerrank&logoColor=black](https://img.shields.io/badge/HackerRank-cheekydev-00EA64?style=for-the-badge\&logo=hackerrank\&logoColor=black)" />   \</a> \</p>
 
 ### Data Science
 
-**Kaggle:** [Devmyre](https://www.kaggle.com/devilbornfire)
 
-
-<p>
-  <a href="#">
-    <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" />
-  </a>
-</p>
-
-**Kaggle:** Coming Soon 🚧
 
 ---
 
-## 🧰 Tech Stack
+## 🧰 Technologies & Tools
 
 ### Languages
 
-<p>
-  <img src="https://skillicons.dev/icons?i=python,cpp,c,js,sql" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,cpp,c,js,ts,sql](https://skillicons.dev/icons?i=python,cpp,c,js,ts,sql)" /> \</p>
 
-### Backend & Development
+### Backend & Frontend
 
-<p>
-  <img src="https://skillicons.dev/icons?i=django,fastapi,flask,html,css" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,html,css](https://skillicons.dev/icons?i=django,fastapi,flask,react,nextjs,html,css)" /> \</p>
 
-### AI / Data
+### AI & Data
 
-<p>
-  <img src="https://skillicons.dev/icons?i=tensorflow,opencv" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=tensorflow,opencv](https://skillicons.dev/icons?i=tensorflow,opencv)" /> \</p>
 
-### DevOps & Tools
+### Databases & Developer Tools
 
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,docker,linux,vscode" />
-</p>
+\<p>   \<img src="[https://skillicons.dev/icons?i=postgres,git,github,docker,linux,vscode](https://skillicons.dev/icons?i=postgres,git,github,docker,linux,vscode)" /> \</p>
 
 ### Currently Exploring
 
-```text
-AI Agents
-Cybersecurity
-Web Security
-MCP Security
-Open Source Development
-System Design
-Advanced DSA
-Quantum Computing
+- AI Agents and LLM Applications
+- AI and Application Security
+- MCP Security
+- Machine Learning and Deep Learning
+- System Design
+- Open Source Development
+- Quantum Computing
+
+---
+
+## 📫 Connect With Me
+
+\<p>
+&#x20; \<a href="[https://www.linkedin.com/in/dev-kumar369/](https://www.linkedin.com/in/dev-kumar369/)">
+&#x20;   \<img src="[https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" />
+&#x20; \</a>
+&#x20; \<a href="[https://github.com/Devmyre369](https://github.com/Devmyre369)">
+&#x20;   \<img src="[https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
+&#x20; \</a>
+\</p>
+
+---
+
+\<div align="center">
+
+*Building, learning, experimenting — one project at a time.*
+
+\</div>
+
